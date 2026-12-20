@@ -70,6 +70,9 @@ A small movable window that stays up while you play (right-click the minimap but
 - On any profession window, **+ Bench** and **+ List** add the selected recipe (as many crafts as the window's quantity box).
 - Shift-click an item to link it in chat.
 - **Ctrl + Shift + click** a recipe sends it with its quantity and materials to the channel your chat box is open on, one line per material. With the chat box closed, you get a preview only you see.
+<img width="556" height="123" alt="mychat" src="https://github.com/user-attachments/assets/ba8a34d2-3a9c-4e53-81d3-b5f238d7dc34" />
+<img width="418" height="131" alt="mychatguild" src="https://github.com/user-attachments/assets/a11503a6-6f6a-4a29-b2c0-172942805c3f" />
+
 - Enchants are listed under Enchanting.
 
 <!-- IMAGE: ![+ Bench and + List on the profession window](images/craft-bench/profession-window.png) -->
