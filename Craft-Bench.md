@@ -8,8 +8,8 @@ Plan your crafts: what they cost in materials, what you still have to buy once y
 
 ## Requirements
 
-- **My Forever Recipe Book** (required): the recipes of every profession.
-- **Auctionator** (optional): auction house and vendor prices. Without it, type prices by hand.
+- **[My forever recipe book](https://www.curseforge.com/wow/addons/my-forever-recipe-book)** (required): the recipes of every profession.
+- **[Auctionator](https://www.curseforge.com/wow/addons/auctionator)** (optional): auction house and vendor prices. Without it, type prices by hand.
 - **OneForAll** (optional): skill-up plan and guild recipes, see [below](#with-oneforall).
 
 ## Opening it
