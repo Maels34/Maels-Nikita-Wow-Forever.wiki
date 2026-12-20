@@ -43,6 +43,7 @@ The shopping list is a tree: crafted reagents (bolts of cloth…) show their own
 - **Clear the list** empties the bench (with a confirmation).
 
 ![Shopping list as a tree with buy vs craft](images/craft-bench/shopping-list.jpg)
+![The bench with a few recipes](images/craft-bench/bench.jpg)
 
 ## Stock
 
