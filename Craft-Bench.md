@@ -43,7 +43,8 @@ The shopping list is a tree: crafted reagents (bolts of cloth…) show their own
 - **Clear the list** empties the bench (with a confirmation).
 
 ![Shopping list as a tree with buy vs craft](images/craft-bench/shopping-list.jpg)
-![The bench with a few recipes](images/craft-bench/bench.jpg)
+
+![The shopping list on the right of the bench](images/craft-bench/bench.jpg)
 
 ## Stock
 
@@ -70,12 +71,15 @@ A small movable window that stays up while you play (right-click the minimap but
 - On any profession window, **+ Bench** and **+ List** add the selected recipe (as many crafts as the window's quantity box).
 - Shift-click an item to link it in chat.
 - **Ctrl + Shift + click** a recipe sends it with its quantity and materials to the channel your chat box is open on, one line per material. With the chat box closed, you get a preview only you see.
-<img width="556" height="123" alt="mychat" src="https://github.com/user-attachments/assets/ba8a34d2-3a9c-4e53-81d3-b5f238d7dc34" />
-<img width="418" height="131" alt="mychatguild" src="https://github.com/user-attachments/assets/a11503a6-6f6a-4a29-b2c0-172942805c3f" />
-
 - Enchants are listed under Enchanting.
 
-<!-- IMAGE: ![+ Bench and + List on the profession window](images/craft-bench/profession-window.png) -->
+![+ Bench and + List on the profession window](images/craft-bench/profession-window.jpg)
+
+A recipe sent with Ctrl + Shift + click: the preview with the chat box closed, then sent to the guild channel.
+
+![Preview only you see](images/craft-bench/mychat.jpg)
+
+![Recipe sent to the guild channel](images/craft-bench/mychatguild.jpg)
 
 ## With OneForAll
 

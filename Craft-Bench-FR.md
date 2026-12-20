@@ -44,6 +44,8 @@ La liste de courses est un arbre : les composants fabriqués (rouleaux d'étoffe
 
 ![Liste de courses en arbre avec acheter ou fabriquer](images/craft-bench/shopping-list.jpg)
 
+![La liste de courses à droite de l'établi](images/craft-bench/bench.jpg)
+
 ## Stock
 
 L'établi lit les sacs de tous tes personnages à la connexion et la banque à chaque ouverture. Un stock comme `36 (30)` veut dire 36 sur ce personnage et 30 ailleurs (banque ou rerolls) ; survole-le pour le détail par personnage.
@@ -71,7 +73,13 @@ Une petite fenêtre déplaçable qui reste affichée pendant que tu joues (clic 
 - **Ctrl + Maj + clic** sur une recette l'envoie avec sa quantité et ses matériaux sur le canal où ta boîte de chat est ouverte, une ligne par matériau. Boîte de chat fermée : un aperçu visible par toi seul.
 - Les enchantements sont répertoriés dans Enchantement.
 
-<!-- IMAGE: ![+ Établi et + Liste dans la fenêtre de métier](images/craft-bench/profession-window.png) -->
+![+ Établi et + Liste dans la fenêtre de métier](images/craft-bench/profession-window.jpg)
+
+Une recette envoyée avec Ctrl + Maj + clic : l'aperçu quand la boîte de chat est fermée, puis l'envoi sur le canal de guilde.
+
+![Aperçu visible par toi seul](images/craft-bench/mychat.jpg)
+
+![Recette envoyée sur le canal de guilde](images/craft-bench/mychatguild.jpg)
 
 ## Avec OneForAll
 
