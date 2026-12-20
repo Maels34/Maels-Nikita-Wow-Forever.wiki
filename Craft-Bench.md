@@ -4,7 +4,7 @@
 
 Plan your crafts: what they cost in materials, what you still have to buy once your stock is deducted, whether to buy or craft the intermediate reagents, and what you earn selling the result.
 
-<!-- IMAGE: ![The bench with a few recipes](images/craft-bench/bench.png) -->
+![The bench with a few recipes](images/craft-bench/bench.jpg)
 
 ## Requirements
 
@@ -30,8 +30,9 @@ Each recipe gets a card:
 - **Craft ×N** crafts it while the profession window is open. Each craft counts the recipe down; it leaves the list once all are made.
 - **Where to learn it**: hover the recipe's name to see the trainers of your faction (zone, coordinates, fee), vendors, drops, quests… and a pattern's AH price.
 
-<!-- IMAGE: ![A card: status strip, cost, resale and profit](images/craft-bench/card.png) -->
-<!-- IMAGE: ![Tooltip on a recipe name: where to learn it](images/craft-bench/recipe-tooltip.png) -->
+![A card: status strip, cost, resale and profit](images/craft-bench/card.jpg)
+
+![Tooltip on a recipe name: where to learn it](images/craft-bench/recipe-tooltip.jpg)
 
 ## Shopping list and buy vs craft
 
@@ -41,7 +42,7 @@ The shopping list is a tree: crafted reagents (bolts of cloth…) show their own
 - **Auctionator list** creates the matching Auctionator shopping list in one click.
 - **Clear the list** empties the bench (with a confirmation).
 
-<!-- IMAGE: ![Shopping list as a tree with buy vs craft](images/craft-bench/shopping-list.png) -->
+![Shopping list as a tree with buy vs craft](images/craft-bench/shopping-list.jpg)
 
 ## Stock
 
@@ -51,7 +52,7 @@ Craft Bench reads the bags of every character at login and the bank each time yo
 
 Put several crafts side by side, with one quantity for all or one per recipe. Each reagent shows need, stock, missing and cost, and its share of the total; the cheapest craft is marked. Buttons: **+ Bench**, **+ List**, remove, **Remove all**.
 
-<!-- IMAGE: ![The comparison page](images/craft-bench/compare.png) -->
+![The comparison page](images/craft-bench/compare.jpg)
 
 ## On-screen list
 
@@ -61,7 +62,7 @@ A small movable window that stays up while you play (right-click the minimap but
 - the materials you own against what is needed;
 - its own search to add recipes on the fly.
 
-<!-- IMAGE: ![The on-screen list next to the action bars](images/craft-bench/onscreen-list.png) -->
+![The on-screen list](images/craft-bench/onscreen-list.jpg)
 
 ## In the profession window and the chat
 
@@ -83,7 +84,9 @@ OneForAll is not modified; Craft Bench only adds to it:
 
 The classic game frame, or a flat **dark skin** with a side menu for the pages. Switch with the button at the top right or `/craftbench skin`.
 
-<!-- IMAGE: ![Classic look and dark skin side by side](images/craft-bench/skins.png) -->
+![Classic look](images/craft-bench/skins1.jpg)
+
+![Dark skin](images/craft-bench/skins2.jpg)
 
 ## Commands
 

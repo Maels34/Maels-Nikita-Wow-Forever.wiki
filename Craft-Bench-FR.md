@@ -4,7 +4,7 @@
 
 Planifie tes fabrications : ce qu'elles coûtent en matériaux, ce qu'il te reste à acheter une fois ton stock déduit, s'il vaut mieux acheter ou fabriquer les composants intermédiaires, et ce que rapporte la revente.
 
-<!-- IMAGE: ![L'établi avec quelques recettes](images/craft-bench/bench.png) -->
+![L'établi avec quelques recettes](images/craft-bench/bench.jpg)
 
 ## Prérequis
 
@@ -30,8 +30,9 @@ Chaque recette a sa carte :
 - **Fabriquer ×N** lance la fabrication, fenêtre du métier ouverte. Chaque fabrication décompte la recette, qui sort de la liste une fois tout fabriqué.
 - **Où l'apprendre** : survole le nom de la recette pour voir les maîtres de ta faction (zone, coordonnées, prix), marchands, butins, quêtes… et le prix d'un patron à l'HV.
 
-<!-- IMAGE: ![Une carte : bande d'état, coût, revente et bénéfice](images/craft-bench/card.png) -->
-<!-- IMAGE: ![Infobulle sur le nom d'une recette : où l'apprendre](images/craft-bench/recipe-tooltip.png) -->
+![Une carte : bande d'état, coût, revente et bénéfice](images/craft-bench/card.jpg)
+
+![Infobulle sur le nom d'une recette : où l'apprendre](images/craft-bench/recipe-tooltip.jpg)
 
 ## Liste de courses : acheter ou fabriquer
 
@@ -41,7 +42,7 @@ La liste de courses est un arbre : les composants fabriqués (rouleaux d'étoffe
 - **Liste Auctionator** crée la liste d'achat Auctionator correspondante en un clic.
 - **Vider la liste** vide l'établi (avec confirmation).
 
-<!-- IMAGE: ![Liste de courses en arbre avec acheter ou fabriquer](images/craft-bench/shopping-list.png) -->
+![Liste de courses en arbre avec acheter ou fabriquer](images/craft-bench/shopping-list.jpg)
 
 ## Stock
 
@@ -51,7 +52,7 @@ L'établi lit les sacs de tous tes personnages à la connexion et la banque à c
 
 Mets plusieurs fabrications côte à côte, avec une quantité pour toutes ou une par recette. Chaque composant affiche besoin, stock, manque et coût, et sa part du total ; la fabrication la moins chère est signalée. Boutons : **+ Établi**, **+ Liste**, retirer, **Tout retirer**.
 
-<!-- IMAGE: ![La page de comparaison](images/craft-bench/compare.png) -->
+![La page de comparaison](images/craft-bench/compare.jpg)
 
 ## Liste à l'écran
 
@@ -61,7 +62,7 @@ Une petite fenêtre déplaçable qui reste affichée pendant que tu joues (clic 
 - les matériaux possédés face aux besoins ;
 - sa propre recherche pour ajouter des recettes à la volée.
 
-<!-- IMAGE: ![La liste à l'écran à côté des barres d'action](images/craft-bench/onscreen-list.png) -->
+![La liste à l'écran](images/craft-bench/onscreen-list.jpg)
 
 ## Dans la fenêtre de métier et le chat
 
@@ -83,7 +84,9 @@ OneForAll n'est pas modifié ; l'établi ne fait que s'y ajouter :
 
 Le cadre classique du jeu, ou un **thème sombre** épuré avec un menu latéral pour les pages. Change avec le bouton en haut à droite ou `/etabli apparence`.
 
-<!-- IMAGE: ![Apparence classique et thème sombre côte à côte](images/craft-bench/skins.png) -->
+![Apparence classique](images/craft-bench/skins1.jpg)
+
+![Thème sombre](images/craft-bench/skins2.jpg)
 
 ## Commandes
 
